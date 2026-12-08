@@ -1,53 +1,28 @@
-# Hi, I'm Bordo 👋
+# Hi, I'm Bordo
 
-### Python Developer | Automation & Telegram Bots
+Python developer focused on Telegram bots, automation and custom utilities.
 
-## 👨‍💻 About Me
+## About
 
-I'm a Python developer focused on building practical applications,
-Telegram bots and automation tools.
+I build Python applications for everyday tasks and business automation.
+Currently working on personal projects and improving my development skills.
 
-I create software solutions that simplify everyday tasks,
-automate workflows and improve productivity.
+## Technologies
 
-## 🚀 What I Do
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
+[![Telegram](https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://core.telegram.org/bots)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 
-- Telegram bot development
-- Python application development
-- Business and task automation
-- Custom scripts and utilities
-- AI-assisted software development
-
-## 🛠 Technologies & Tools
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://core.telegram.org/bots)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BordoCEO)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-
-## 📂 Projects
-
-My portfolio focuses on:
+## Projects
 
 - Telegram bots
-- Business automation
+- Automation scripts
 - Python applications
-- Custom automation scripts
 
-[View my repositories](https://github.com/BordoCEO?tab=repositories)
+[View all repositories](https://github.com/BordoCEO?tab=repositories)
 
-## 🤝 Open to Collaboration
+## Contact
 
-Open to freelance projects and collaboration in:
+Open to freelance projects and collaboration.
 
-- Telegram bot development
-- Business process automation
-- Custom Python solutions
-
-## 📬 Contact Me
-
-[![Telegram](https://img.shields.io/badge/Telegram-@S1nch3z-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/S1nch3z)
-
----
-
-Building useful software. Automating routine tasks.
+[![Telegram](https://img.shields.io/badge/Telegram-@S1nch3z-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/S1nch3z)
